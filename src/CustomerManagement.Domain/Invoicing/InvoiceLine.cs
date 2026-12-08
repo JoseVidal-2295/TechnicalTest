@@ -11,7 +11,7 @@ public class InvoiceLine
     {
     }
 
-    internal InvoiceLine(string itemCode, int quantity, decimal unitPrice, TaxRate taxRate)
+    public InvoiceLine(string itemCode, int quantity, decimal unitPrice, TaxRate taxRate)
     {
         ArgumentNullException.ThrowIfNull(taxRate);
 
