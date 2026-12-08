@@ -13,6 +13,10 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CustomerManagement.Infrastr
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CustomerManagement.WinForms", "src\CustomerManagement.WinForms\CustomerManagement.WinForms.csproj", "{26B2B49A-EADF-4652-B4BC-8E3476D5E3D2}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{341AC225-4682-4954-BFDD-CADC96B35AE1}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CustomerManagement.UnitTests", "tests\CustomerManagement.UnitTests\CustomerManagement.UnitTests.csproj", "{69533C10-FFD5-4712-944F-589A0EBEDFB7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -35,11 +39,16 @@ Global
 		{26B2B49A-EADF-4652-B4BC-8E3476D5E3D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{26B2B49A-EADF-4652-B4BC-8E3476D5E3D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{26B2B49A-EADF-4652-B4BC-8E3476D5E3D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{69533C10-FFD5-4712-944F-589A0EBEDFB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69533C10-FFD5-4712-944F-589A0EBEDFB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69533C10-FFD5-4712-944F-589A0EBEDFB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69533C10-FFD5-4712-944F-589A0EBEDFB7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
+		{69533C10-FFD5-4712-944F-589A0EBEDFB7} = {341AC225-4682-4954-BFDD-CADC96B35AE1}
 		{069B8BD7-5D2D-4BF3-8DB5-79E06B676AAB} = {0BDD9728-6280-4670-835A-A30E57E51D69}
 		{A4910FE8-27A5-49A0-8EC2-6991532314A1} = {0BDD9728-6280-4670-835A-A30E57E51D69}
 		{EADF4E9E-72A8-4603-9720-C61B51AF7A77} = {0BDD9728-6280-4670-835A-A30E57E51D69}
